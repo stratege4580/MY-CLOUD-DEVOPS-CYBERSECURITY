@@ -76,13 +76,13 @@ Each project aims to demonstrate technical understanding, problem-solving, and r
 
 <h2>CERTIFICATIONS & PROFESSIONAL DEVELOPMENT</h2>
 
-- Microsoft Azure Fundamentals (AZ-900) — Completed
-- Microsoft Azure Administrator (AZ-104) — In preparation
-- ISO 27001 — Professional development
-- CCNA / CompTIA Security+ — Professional development
-- AZ-500
+- Microsoft Azure Fundamentals (AZ-900) 
+- Microsoft Azure Administrator (AZ-104)
+- Sc-500 
+- ISO 27001 -LI
+- CompTIA Security+
 - AWS SOLUTIONS ARCHITECT
-
+-ccna
 <h2>PROFESSIONAL PHILOSOPHY</h2>
 
 Build reliable infrastructure. Automate intelligently. Secure by design. Continuously improve.
